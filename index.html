@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HA NOI Restaurant | Autentická vietnamská kuchyňa & Sushi | Košice</title>
+    <meta name="description" content="HA NOI Restaurant v Košiciach ponúka autentickú vietnamskú kuchyňu, čerstvé sushi a ázijské špeciality. Hlavná 37, Košice. Objednajte si online!">
+    <meta property="og:title" content="HA NOI Restaurant | Košice">
+    <meta property="og:description" content="Autentická vietnamská kuchyňa & sushi v srdci Košíc">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">河内</div>
+            <div class="preloader-text">HA NOI</div>
+            <div class="preloader-bar"><div class="preloader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor" class="cursor"></div>
+    <div id="cursor-follower" class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-kanji">河内</span>
+                <span class="logo-text">HA NOI</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active" data-section="home">Domov</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">O nás</a></li>
+                <li><a href="#menu" class="nav-link" data-section="menu">Menu</a></li>
+                <li><a href="#specials" class="nav-link" data-section="specials">Špeciality</a></li>
+                <li><a href="#gallery" class="nav-link" data-section="gallery">Galéria</a></li>
+                <li><a href="#reviews" class="nav-link" data-section="reviews">Recenzie</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Kontakt</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <a href="tel:+421902284763" class="nav-cta">Rezervovať</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-links">
+            <li><a href="#home" class="mobile-link">Domov</a></li>
+            <li><a href="#about" class="mobile-link">O nás</a></li>
+            <li><a href="#menu" class="mobile-link">Menu</a></li>
+            <li><a href="#specials" class="mobile-link">Špeciality</a></li>
+            <li><a href="#gallery" class="mobile-link">Galéria</a></li>
+            <li><a href="#reviews" class="mobile-link">Recenzie</a></li>
+            <li><a href="#contact" class="mobile-link">Kontakt</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="hero-content">
+
+            <h1 class="hero-title animate-in">
+                <span class="title-line">Chuť</span>
+                <span class="title-line accent">Vietnamu</span>
+                <span class="title-line">v Košiciach</span>
+            </h1>
+            <p class="hero-subtitle animate-in">Autentické vietnamské jedlá a čerstvé sushi pripravené s láskou a tradíciou od roku 2018</p>
+            <div class="hero-actions animate-in">
+                <a href="#menu" class="btn btn-primary">
+                    <span>Pozrieť Menu</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#about" class="btn btn-outline">Náš príbeh</a>
+            </div>
+            <div class="hero-stats animate-in">
+                <div class="stat">
+                    <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">jedál v menu</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="7">0</span>
+                    <span class="stat-label">dní v týždni</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="6">0</span>
+                    <span class="stat-label">rokov tradície</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img-main reveal-left">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-28/7e332138-93b6-43f3-9d90-ab1aa6203b9e.jpeg" alt="HA NOI Restaurant" loading="lazy">
+                        <div class="img-badge">
+                            <span class="badge-year">EST.</span>
+                            <span class="badge-number">2018</span>
+                        </div>
+                    </div>
+                    <div class="about-img-secondary reveal-left" style="animation-delay: 0.2s">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/9945c0ff-282e-4664-ae0f-136c51d4f387.jpeg" alt="Pho Bo" loading="lazy">
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="section-tag">Náš príbeh</span>
+                    <h2 class="section-title">Kde sa <em>tradícia</em> stretáva s <em>vášňou</em></h2>
+                    <p class="about-text">
+                        HA NOI Restaurant prináša autentické chute Vietnamu priamo do srdca Košíc. 
+                        Naše recepty pochádzajú priamo z ulíc Hanoja, kde sa varí s láskou a oddanosťou k tradícii.
+                    </p>
+                    <p class="about-text">
+                        Každé jedlo pripravujeme z čerstvých ingrediencií, s dôrazom na kvalitu a autentickú chuť. 
+                        Od legendárneho Pho, cez chrumkavé sushi, až po voňavé wok jedlá — u nás si každý nájde to svoje.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><path d="M12 11c0-2 1-4 3-5"/><path d="M12 11c0-2-1-4-3-5"/><circle cx="12" cy="15" r="1.5"/></svg></div>
+                            <div>
+                                <h4>Čerstvé ingrediencie</h4>
+                                <p>Denne dovážané bylinky a zelenina</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5"><path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6z"/><line x1="6" y1="17" x2="18" y2="17"/></svg></div>
+                            <div>
+                                <h4>Vietnamský šéfkuchár</h4>
+                                <p>Autentické receptúry z Hanoja</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+                            <div>
+                                <h4>Top hodnotenie</h4>
+                                <p>4.6/5 od 500+ zákazníkov</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee Banner -->
+    <div class="marquee-banner">
+        <div class="marquee-track">
+            <span>🍜 PHO BO</span>
+            <span>·</span>
+            <span>🍣 SUSHI</span>
+            <span>·</span>
+            <span>🥟 ZÁVITKY</span>
+            <span>·</span>
+            <span>🍛 KARI</span>
+            <span>·</span>
+            <span>🥗 ŠALÁTY</span>
+            <span>·</span>
+            <span>🍜 PAD THAI</span>
+            <span>·</span>
+            <span>🥢 WOK</span>
+            <span>·</span>
+            <span>🍜 PHO BO</span>
+            <span>·</span>
+            <span>🍣 SUSHI</span>
+            <span>·</span>
+            <span>🥟 ZÁVITKY</span>
+            <span>·</span>
+            <span>🍛 KARI</span>
+            <span>·</span>
+            <span>🥗 ŠALÁTY</span>
+            <span>·</span>
+            <span>🍜 PAD THAI</span>
+            <span>·</span>
+            <span>🥢 WOK</span>
+            <span>·</span>
+        </div>
+    </div>
+
+    <!-- Specials Section -->
+    <section id="specials" class="specials section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Chef's Choice</span>
+                <h2 class="section-title">Naše <em>Špeciality</em></h2>
+                <p class="section-desc">Jedlá, ktoré definujú našu kuchyňu a zanechajú nezabudnuteľný dojem</p>
+            </div>
+            <div class="specials-grid">
+                <div class="special-card featured reveal-up">
+                    <div class="special-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/9945c0ff-282e-4664-ae0f-136c51d4f387.jpeg" alt="Pho Bo" loading="lazy">
+                        <div class="special-overlay">
+                            <span class="special-badge">⭐ Bestseller</span>
+                        </div>
+                    </div>
+                    <div class="special-content">
+                        <span class="special-category">Vietnamská polievka</span>
+                        <h3>Pho Bo</h3>
+                        <p>Tradičná vietnamská polievka s hovädzím mäsom, ryžovými rezancami a aromatickými bylinkami. Varená 12 hodín.</p>
+                        <div class="special-footer">
+                            <span class="special-price">11,90 €</span>
+                            <button class="add-to-cart-btn" data-name="Pho Bo" data-price="11.90" data-img="https://images.bolt.eu/store/2024/2024-08-29/9945c0ff-282e-4664-ae0f-136c51d4f387.jpeg">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                Pridať
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="special-card reveal-up" style="animation-delay:0.1s">
+                    <div class="special-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/96e34755-3c32-4880-9885-c59b4c995735.jpeg" alt="Chrumkavé kura" loading="lazy">
+                        <div class="special-overlay">
+                            <span class="special-badge">🔥 Obľúbené</span>
+                        </div>
+                    </div>
+                    <div class="special-content">
+                        <span class="special-category">Vyprážané jedlá</span>
+                        <h3>Chrumkavé kura</h3>
+                        <p>Chrumkavé kuracie plátky s restovanou zeleninou a teriyaki omáčkou.</p>
+                        <div class="special-footer">
+                            <span class="special-price">8,80 €</span>
+                            <button class="add-to-cart-btn" data-name="Chrumkavé kura" data-price="8.80" data-img="https://images.bolt.eu/store/2024/2024-08-29/96e34755-3c32-4880-9885-c59b4c995735.jpeg">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                Pridať
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="special-card reveal-up" style="animation-delay:0.2s">
+                    <div class="special-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/30a7ddb6-cf31-457a-974e-ecc1e67983e9.jpeg" alt="Sake Roll" loading="lazy">
+                        <div class="special-overlay">
+                            <span class="special-badge">🍣 Premium</span>
+                        </div>
+                    </div>
+                    <div class="special-content">
+                        <span class="special-category">Sushi Rolls</span>
+                        <h3>Sake Roll</h3>
+                        <p>Losos, uhorka, avokádo a krabia tyčinka v dokonalom sushi rolku.</p>
+                        <div class="special-footer">
+                            <span class="special-price">15,90 €</span>
+                            <button class="add-to-cart-btn" data-name="Sake Roll" data-price="15.90" data-img="https://images.bolt.eu/store/2024/2024-08-29/30a7ddb6-cf31-457a-974e-ecc1e67983e9.jpeg">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                Pridať
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="special-card reveal-up" style="animation-delay:0.3s">
+                    <div class="special-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/cbf419cc-abe4-4656-b43d-74df6ad595d7.jpeg" alt="Pad Thai" loading="lazy">
+                        <div class="special-overlay">
+                            <span class="special-badge">🥢 Klasika</span>
+                        </div>
+                    </div>
+                    <div class="special-content">
+                        <span class="special-category">Wok jedlá</span>
+                        <h3>Pad Thai</h3>
+                        <p>Opekané ryžové rezance s vajcom, arašidmi, tamarínom a čerstvým korianderom.</p>
+                        <div class="special-footer">
+                            <span class="special-price">6,90 €</span>
+                            <button class="add-to-cart-btn" data-name="Pad Thai" data-price="6.90" data-img="https://images.bolt.eu/store/2024/2024-08-29/cbf419cc-abe4-4656-b43d-74df6ad595d7.jpeg">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                                Pridať
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Menu Section -->
+    <section id="menu" class="menu-section section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Naše menu</span>
+                <h2 class="section-title">Objavte <em>chute Ázie</em></h2>
+                <p class="section-desc">Kompletné menu s autentickými jedlami z Vietnamu, Thajska a Japonska</p>
+            </div>
+
+            <!-- Menu Category Tabs -->
+            <div class="menu-tabs" id="menuTabs">
+                <button class="menu-tab active" data-category="all">Všetko</button>
+                <button class="menu-tab" data-category="vyprazane">🍗 Vyprážané</button>
+                <button class="menu-tab" data-category="polievky">🍜 Polievky</button>
+                <button class="menu-tab" data-category="wok">🥘 Wok</button>
+                <button class="menu-tab" data-category="salaty">🥗 Šaláty</button>
+                <button class="menu-tab" data-category="pho">🍲 Veľké polievky</button>
+                <button class="menu-tab" data-category="sushi">🍣 Sushi</button>
+                <button class="menu-tab" data-category="restovane">🥢 Restované</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Vyprážané jedlá -->
+                <div class="menu-item" data-category="vyprazane">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/96e34755-3c32-4880-9885-c59b4c995735.jpeg" alt="Chrumkavé kura" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Chrumkavé kura</h3>
+                            <span class="menu-item-weight">180g</span>
+                        </div>
+                        <p>Chrumkavé kuracie plátky, restovaná zelenina s teriyaki omáčkou.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">8,80 €</span>
+                            <button class="add-btn" data-name="Chrumkavé kura" data-price="8.80" data-img="https://images.bolt.eu/store/2024/2024-08-29/96e34755-3c32-4880-9885-c59b4c995735.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="vyprazane">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/48e48d1e-ea94-48a5-81cd-a49335140917.jpeg" alt="Chrumkavá kačica" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Chrumkavá kačica</h3>
+                            <span class="menu-item-weight">180g</span>
+                        </div>
+                        <p>Chrumkavé kačacie plátky, restovaná zelenina s teriyaki omáčkou.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">10,20 €</span>
+                            <button class="add-btn" data-name="Chrumkavá kačica" data-price="10.20" data-img="https://images.bolt.eu/store/2024/2024-08-29/48e48d1e-ea94-48a5-81cd-a49335140917.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="vyprazane">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-09-01/7db91968-0755-4ab8-914d-1e8fc4df4929.jpeg" alt="Kuracie v tempure" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Kuracie v tempure</h3>
+                        </div>
+                        <p>Vyprážané kuracie mäso v chrumkavom cestíčku, majonéza, teriyaki, sezam.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">7,80 €</span>
+                            <button class="add-btn" data-name="Kuracie v tempure" data-price="7.80" data-img="https://images.bolt.eu/store/2024/2024-09-01/7db91968-0755-4ab8-914d-1e8fc4df4929.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="vyprazane">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/54f4e348-059d-46a7-a27b-4d916cfdb94c.jpeg" alt="Krevety v tempure" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Krevety v tempure</h3>
+                        </div>
+                        <p>Vyprážané krevety v chrumkavom cestíčku, majonéza, teriyaki, sezam.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">7,80 €</span>
+                            <button class="add-btn" data-name="Krevety v tempure" data-price="7.80" data-img="https://images.bolt.eu/store/2024/2024-08-29/54f4e348-059d-46a7-a27b-4d916cfdb94c.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="vyprazane">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/c7e8b5f7-8803-4861-93f7-82a9c465f480.jpeg" alt="Vyprážané závitky" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Vyprážané závitky</h3>
+                            <span class="menu-item-weight">4ks</span>
+                        </div>
+                        <p>Jarné závitky plnené bravčovým mäsom, vajcom, zeleninou, sladká čili omáčka.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">7,50 €</span>
+                            <button class="add-btn" data-name="Vyprážané závitky" data-price="7.50" data-img="https://images.bolt.eu/store/2024/2024-08-29/c7e8b5f7-8803-4861-93f7-82a9c465f480.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Polievky -->
+                <div class="menu-item" data-category="polievky">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/95ebb0c0-497c-446b-8b8a-b6765af96214.jpeg" alt="Ostrokyslá polievka" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Ostrokyslá polievka</h3>
+                            <span class="menu-item-weight">0,3l</span>
+                        </div>
+                        <p>Kurací vývar, kuracie mäso, vajce, sušené huby, zelenina, ocot, čili.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">3,10 €</span>
+                            <button class="add-btn" data-name="Ostrokyslá 0,3l" data-price="3.10" data-img="https://images.bolt.eu/store/2024/2024-08-29/95ebb0c0-497c-446b-8b8a-b6765af96214.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="polievky">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-09-01/b0f1f35b-f362-4526-9e75-c541e035e866.png" alt="Hanojský vývar kurací" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Hanojský vývar kurací</h3>
+                        </div>
+                        <p>Hanojský vývar, kuracie mäso, ryžové rezance, sójové klíčky, koriander.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">3,10 €</span>
+                            <button class="add-btn" data-name="Hanojský vývar kurací" data-price="3.10" data-img="https://images.bolt.eu/store/2024/2024-09-01/b0f1f35b-f362-4526-9e75-c541e035e866.png">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="polievky">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/0e9c19bb-126b-4dbe-8158-c76f28ab845a.jpeg" alt="Tom Yum vývar" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Tom Yum vývar</h3>
+                        </div>
+                        <p>Citrónová tráva, galangal, zelenina, huby, kokosové mlieko, koriander.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">2,90 €</span>
+                            <button class="add-btn" data-name="Tom Yum vývar" data-price="2.90" data-img="https://images.bolt.eu/store/2024/2024-08-29/0e9c19bb-126b-4dbe-8158-c76f28ab845a.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wok -->
+                <div class="menu-item" data-category="wok">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/3675e988-8531-42e8-b84b-4d63e6956e68.jpeg" alt="Opekané vaječné rezance" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Opekané vaječné rezance</h3>
+                            <span class="menu-item-weight">500g</span>
+                        </div>
+                        <p>Opekané rezance, vajce, zelenina, pak choi, sójová omáčka.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">6,50 €</span>
+                            <button class="add-btn" data-name="Opekané vaječné rezance" data-price="6.50" data-img="https://images.bolt.eu/store/2024/2024-08-29/3675e988-8531-42e8-b84b-4d63e6956e68.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="wok">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/cbf419cc-abe4-4656-b43d-74df6ad595d7.jpeg" alt="Pad Thai" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Pad Thai</h3>
+                            <span class="menu-item-weight">500g</span>
+                        </div>
+                        <p>Široké ryžové rezance, vajce, arašidy, tamarín, čili, koriander.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">6,90 €</span>
+                            <button class="add-btn" data-name="Pad Thai" data-price="6.90" data-img="https://images.bolt.eu/store/2024/2024-08-29/cbf419cc-abe4-4656-b43d-74df6ad595d7.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="wok">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/b3462979-6212-45f3-913d-b5568e171bd3.jpeg" alt="Opekaná ryža" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Opekaná ryža</h3>
+                            <span class="menu-item-weight">500g</span>
+                        </div>
+                        <p>Opekaná ryža s vajcom, pak choi, pór, mrkva, sójové klíčky.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">6,40 €</span>
+                            <button class="add-btn" data-name="Opekaná ryža" data-price="6.40" data-img="https://images.bolt.eu/store/2024/2024-08-29/b3462979-6212-45f3-913d-b5568e171bd3.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Šaláty -->
+                <div class="menu-item" data-category="salaty">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/64485677-f29a-440e-b0be-39cff821a88c.png" alt="Avokádo šalát" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Avokádo šalát</h3>
+                            <span class="menu-item-weight">350g</span>
+                        </div>
+                        <p>Avokádo, ľadový šalát, rukola, paprika, cherry paradajka, uhorka, sezam.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">7,90 €</span>
+                            <button class="add-btn" data-name="Avokádo šalát" data-price="7.90" data-img="https://images.bolt.eu/store/2024/2024-08-29/64485677-f29a-440e-b0be-39cff821a88c.png">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="salaty">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-09-01/c626ddcc-f4c4-4ad7-9ccb-6c372c2c9dfb.jpeg" alt="Grilovaný kurací šalát" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Grilovaný kurací šalát</h3>
+                            <span class="menu-item-weight">420g</span>
+                        </div>
+                        <p>Grilované kura, avokádo, ľadový šalát, rukola, paprika, cherry paradajka.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">8,50 €</span>
+                            <button class="add-btn" data-name="Grilovaný kurací šalát" data-price="8.50" data-img="https://images.bolt.eu/store/2024/2024-09-01/c626ddcc-f4c4-4ad7-9ccb-6c372c2c9dfb.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="salaty">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-09-01/b6868e92-3974-4276-8e1f-d742b496380e.jpeg" alt="Grilovaný lososový šalát" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Grilovaný lososový šalát</h3>
+                            <span class="menu-item-weight">420g</span>
+                        </div>
+                        <p>Grilovaný losos, avokádo, rukola, paprika, cherry paradajka, uhorka, sezam.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">11,90 €</span>
+                            <button class="add-btn" data-name="Grilovaný lososový šalát" data-price="11.90" data-img="https://images.bolt.eu/store/2024/2024-09-01/b6868e92-3974-4276-8e1f-d742b496380e.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Veľké polievky -->
+                <div class="menu-item" data-category="pho">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/9945c0ff-282e-4664-ae0f-136c51d4f387.jpeg" alt="Pho Bo" loading="lazy">
+                        <span class="item-badge bestseller">Bestseller</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Pho Bo</h3>
+                            <span class="menu-item-weight">1l</span>
+                        </div>
+                        <p>Vývar z kostí s vietnamskými bylinkami, ryžové rezance, hovädzie mäso.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">11,90 €</span>
+                            <button class="add-btn" data-name="Pho Bo" data-price="11.90" data-img="https://images.bolt.eu/store/2024/2024-08-29/9945c0ff-282e-4664-ae0f-136c51d4f387.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pho">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/f7491bf7-3cde-4db4-9172-883d38b549e4.jpeg" alt="Pho Ga" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Pho Ga</h3>
+                            <span class="menu-item-weight">1l</span>
+                        </div>
+                        <p>Vývar z kostí s vietnamskými bylinkami, ryžové rezance, kuracie mäso.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">11,50 €</span>
+                            <button class="add-btn" data-name="Pho Ga" data-price="11.50" data-img="https://images.bolt.eu/store/2024/2024-08-29/f7491bf7-3cde-4db4-9172-883d38b549e4.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="pho">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-09-01/f99ff339-ad9c-48a8-b1a2-49290fe6fe98.png" alt="Canh Tom" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Canh Tom</h3>
+                            <span class="menu-item-weight">1l</span>
+                        </div>
+                        <p>Tom Yum vývar, ryžové rezance, krevety, tofu, kuracie mäso, čili.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">13,90 €</span>
+                            <button class="add-btn" data-name="Canh Tom" data-price="13.90" data-img="https://images.bolt.eu/store/2024/2024-09-01/f99ff339-ad9c-48a8-b1a2-49290fe6fe98.png">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sushi -->
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-09-01/ad6fa81e-e27a-4319-a261-eb9f57785746.png" alt="Tempura Maki Set" loading="lazy">
+                        <span class="item-badge premium">Premium</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Tempura Maki Set</h3>
+                            <span class="menu-item-weight">16ks</span>
+                        </div>
+                        <p>Losos, tuniak, krevety, krabia tyčinka s avokádom v tempure.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">16,10 €</span>
+                            <button class="add-btn" data-name="Tempura Maki Set" data-price="16.10" data-img="https://images.bolt.eu/store/2024/2024-09-01/ad6fa81e-e27a-4319-a261-eb9f57785746.png">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-09-01/8792cea4-0b3e-435b-9586-cf70b76fba56.png" alt="Maki Set" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Maki Set</h3>
+                            <span class="menu-item-weight">16ks</span>
+                        </div>
+                        <p>Losos, tuniak, krevety, avokádo v klasickom maki.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">12,80 €</span>
+                            <button class="add-btn" data-name="Maki Set" data-price="12.80" data-img="https://images.bolt.eu/store/2024/2024-09-01/8792cea4-0b3e-435b-9586-cf70b76fba56.png">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/435534e0-5ef6-47aa-841c-fc2bed9f94aa.jpeg" alt="Poké Bowl" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Poké Bowl</h3>
+                            <span class="menu-item-weight">500g</span>
+                        </div>
+                        <p>Sushi ryža, edamame, avokádo, wakame, morská riasa, uhorka, sezam.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">6,90 €</span>
+                            <button class="add-btn" data-name="Poké Bowl" data-price="6.90" data-img="https://images.bolt.eu/store/2024/2024-08-29/435534e0-5ef6-47aa-841c-fc2bed9f94aa.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/0a4f55c0-af0d-41b2-a67c-59d71533efc6.jpeg" alt="Maki losos" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Maki losos</h3>
+                            <span class="menu-item-weight">8ks</span>
+                        </div>
+                        <p>Klasické lososové maki rolky.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">5,80 €</span>
+                            <button class="add-btn" data-name="Maki losos" data-price="5.80" data-img="https://images.bolt.eu/store/2024/2024-08-29/0a4f55c0-af0d-41b2-a67c-59d71533efc6.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/30a7ddb6-cf31-457a-974e-ecc1e67983e9.jpeg" alt="Sake Roll" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Sake Roll</h3>
+                            <span class="menu-item-weight">8ks</span>
+                        </div>
+                        <p>Losos, uhorka, avokádo, krabia tyčinka.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">15,90 €</span>
+                            <button class="add-btn" data-name="Sake Roll" data-price="15.90" data-img="https://images.bolt.eu/store/2024/2024-08-29/30a7ddb6-cf31-457a-974e-ecc1e67983e9.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/4009d7a0-40e3-41a0-8d1f-f437752d785f.jpeg" alt="Tuna Roll" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Tuna Roll</h3>
+                            <span class="menu-item-weight">8ks</span>
+                        </div>
+                        <p>Tuniak, avokádo, uhorka, žltá reďkovka, syr, kaviár.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">16,90 €</span>
+                            <button class="add-btn" data-name="Tuna Roll" data-price="16.90" data-img="https://images.bolt.eu/store/2024/2024-08-29/4009d7a0-40e3-41a0-8d1f-f437752d785f.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-09-01/31251bb8-01e4-4c37-9684-923ef8975512.jpeg" alt="California Roll" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>California Roll</h3>
+                            <span class="menu-item-weight">8ks</span>
+                        </div>
+                        <p>Krabia tyčinka, avokádo, syr, kaviár, sezam.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">14,50 €</span>
+                            <button class="add-btn" data-name="California Roll" data-price="14.50" data-img="https://images.bolt.eu/store/2024/2024-09-01/31251bb8-01e4-4c37-9684-923ef8975512.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="sushi">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/ae572df2-1819-4d86-a096-999653186f2f.jpeg" alt="Nigiri losos" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Nigiri losos</h3>
+                            <span class="menu-item-weight">2ks</span>
+                        </div>
+                        <p>Ručne formované nigiri s čerstvým lososom.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">4,90 €</span>
+                            <button class="add-btn" data-name="Nigiri losos" data-price="4.90" data-img="https://images.bolt.eu/store/2024/2024-08-29/ae572df2-1819-4d86-a096-999653186f2f.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restované jedlá -->
+                <div class="menu-item" data-category="restovane">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/8885fb2e-a807-477d-9478-6f1d54b70020.jpeg" alt="Pikantné kuracie kung pao" loading="lazy">
+                        <span class="item-badge spicy">🌶️ Pikantné</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Kung Pao kura</h3>
+                            <span class="menu-item-weight">400g</span>
+                        </div>
+                        <p>Restované kuracie mäso, zelenina, huby, pikantná kung pao omáčka.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">7,30 €</span>
+                            <button class="add-btn" data-name="Kung Pao kura" data-price="7.30" data-img="https://images.bolt.eu/store/2024/2024-08-29/8885fb2e-a807-477d-9478-6f1d54b70020.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="restovane">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/899447b4-ac10-478b-9b90-f7f123bc68f7.jpeg" alt="Thajské kuracie kari" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Thajské kuracie kari</h3>
+                            <span class="menu-item-weight">400g</span>
+                        </div>
+                        <p>Restované kuracie mäso, zelenina, huby, kari omáčka.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">7,30 €</span>
+                            <button class="add-btn" data-name="Thajské kuracie kari" data-price="7.30" data-img="https://images.bolt.eu/store/2024/2024-08-29/899447b4-ac10-478b-9b90-f7f123bc68f7.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="restovane">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/872b1b01-09c5-4764-a883-5b975be854ab.jpeg" alt="Hovädzie teriyaki" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Hovädzie teriyaki</h3>
+                            <span class="menu-item-weight">400g</span>
+                        </div>
+                        <p>Restované hovädzie mäso, zelenina, huby, teriyaki omáčka.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">9,10 €</span>
+                            <button class="add-btn" data-name="Hovädzie teriyaki" data-price="9.10" data-img="https://images.bolt.eu/store/2024/2024-08-29/872b1b01-09c5-4764-a883-5b975be854ab.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="restovane">
+                    <div class="menu-item-img">
+                        <img src="https://images.bolt.eu/store/2024/2024-08-29/55c82712-5a74-4ddc-96ab-1f8788a6a848.jpeg" alt="Sladkokyslé tofu" loading="lazy">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-top">
+                            <h3>Sladkokyslé tofu</h3>
+                            <span class="menu-item-weight">400g</span>
+                        </div>
+                        <p>Restované tofu so sladkokyslou omáčkou, zelenina, huby.</p>
+                        <div class="menu-item-bottom">
+                            <span class="menu-item-price">8,10 €</span>
+                            <button class="add-btn" data-name="Sladkokyslé tofu" data-price="8.10" data-img="https://images.bolt.eu/store/2024/2024-08-29/55c82712-5a74-4ddc-96ab-1f8788a6a848.jpeg">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Galéria</span>
+                <h2 class="section-title">Momentky z <em>kuchyne</em></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large reveal-up">
+                    <img src="https://images.bolt.eu/store/2024/2024-08-29/9945c0ff-282e-4664-ae0f-136c51d4f387.jpeg" alt="Pho Bo" loading="lazy">
+                    <div class="gallery-overlay"><span>Pho Bo</span></div>
+                </div>
+                <div class="gallery-item reveal-up" style="animation-delay:0.1s">
+                    <img src="https://images.bolt.eu/store/2024/2024-08-29/30a7ddb6-cf31-457a-974e-ecc1e67983e9.jpeg" alt="Sake Roll" loading="lazy">
+                    <div class="gallery-overlay"><span>Sake Roll</span></div>
+                </div>
+                <div class="gallery-item reveal-up" style="animation-delay:0.2s">
+                    <img src="https://images.bolt.eu/store/2024/2024-08-29/96e34755-3c32-4880-9885-c59b4c995735.jpeg" alt="Chrumkavé kura" loading="lazy">
+                    <div class="gallery-overlay"><span>Chrumkavé kura</span></div>
+                </div>
+                <div class="gallery-item reveal-up" style="animation-delay:0.15s">
+                    <img src="https://images.bolt.eu/store/2024/2024-08-29/cbf419cc-abe4-4656-b43d-74df6ad595d7.jpeg" alt="Pad Thai" loading="lazy">
+                    <div class="gallery-overlay"><span>Pad Thai</span></div>
+                </div>
+                <div class="gallery-item tall reveal-up" style="animation-delay:0.25s">
+                    <img src="https://images.bolt.eu/store/2024/2024-08-29/4009d7a0-40e3-41a0-8d1f-f437752d785f.jpeg" alt="Tuna Roll" loading="lazy">
+                    <div class="gallery-overlay"><span>Tuna Roll</span></div>
+                </div>
+                <div class="gallery-item reveal-up" style="animation-delay:0.3s">
+                    <img src="https://images.bolt.eu/store/2024/2024-08-29/435534e0-5ef6-47aa-841c-fc2bed9f94aa.jpeg" alt="Poké Bowl" loading="lazy">
+                    <div class="gallery-overlay"><span>Poké Bowl</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Recenzie</span>
+                <h2 class="section-title">Čo hovoria naši <em>zákazníci</em></h2>
+                <div class="reviews-summary">
+                    <div class="review-stars">★★★★★</div>
+                    <span class="review-avg">4.6 / 5</span>
+                    <span class="review-count">z 500+ hodnotení</span>
+                </div>
+            </div>
+            <div class="reviews-slider" id="reviewsSlider">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">MK</div>
+                        <div>
+                            <h4>Martin K.</h4>
+                            <div class="review-stars-small">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"Najlepšie Pho v Košiciach! Vývar je varený celé hodiny a chutiť to naozaj. Vraciam sa sem pravidelne a nikdy som nebol sklamaný."</p>
+                    <span class="review-date">pred 2 týždňami</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">AV</div>
+                        <div>
+                            <h4>Anna V.</h4>
+                            <div class="review-stars-small">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"Sushi tu je na úrovni! Čerstvé ryby, krásna prezentácia a veľké porcie. Sake Roll je absolútna jednotka. Odporúčam každému!"</p>
+                    <span class="review-date">pred 1 mesiacom</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">PB</div>
+                        <div>
+                            <h4>Peter B.</h4>
+                            <div class="review-stars-small">★★★★★</div>
+                        </div>
+                    </div>
+                    <p>"Chrumkavá kačica je neuveriteľná! A cena je úplne fair za kvalitu, ktorú dostanete. Super atmosféra a milý personál."</p>
+                    <span class="review-date">pred 3 dňami</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">EH</div>
+                        <div>
+                            <h4>Eva H.</h4>
+                            <div class="review-stars-small">★★★★☆</div>
+                        </div>
+                    </div>
+                    <p>"Pad Thai tu robili perfektne, chuť tamarínu je výrazná a arašidy dodávajú super textúru. Veľká porcia, najedla som sa ako nikdy."</p>
+                    <span class="review-date">pred 1 týždňom</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Roulette Section -->
+    <section class="roulette-section" id="roulette">
+        <div class="container">
+            <div class="roulette-container">
+                <div class="roulette-left">
+                    <span class="section-tag">Neviete si vybrať?</span>
+                    <h2 class="section-title">Koleso <em>šťastia</em></h2>
+                    <p class="section-desc">Nechajte osud rozhodnúť za vás! Zatočte kolesom a objavte vaše ďalšie obľúbené jedlo z nášho menu.</p>
+                    <br>
+                    <p class="section-desc" style="font-size: 14px; color: var(--text-muted);">Kliknite na SPIN alebo ťuknite na koleso a nechajte sa prekvapiť 🎰</p>
+                </div>
+                <div class="roulette-wrapper">
+                    <div class="roulette-pointer">▼</div>
+                    <div class="roulette-wheel" id="rouletteWheel">
+                        <div class="roulette-inner-ring"></div>
+                    </div>
+                    <button class="roulette-center" id="rouletteSpin">
+                        <span>SPIN</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roulette Result Modal -->
+    <div class="roulette-result" id="rouletteResult">
+        <div class="result-card">
+            <div class="result-emoji" id="resultEmoji">🍜</div>
+            <h3 id="resultName">Pho Bo</h3>
+            <p class="result-desc" id="resultDesc">Tradičná vietnamská polievka</p>
+            <p class="result-price" id="resultPrice">11,90 €</p>
+            <div class="result-actions">
+                <button class="result-close" id="resultClose">Zatvoriť</button>
+                <button class="result-add" id="resultAdd">Pridať do košíka</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mood Food Recommender -->
+    <section class="mood-section" id="mood">
+        <div class="container">
+            <div class="mood-container">
+                <div class="section-header center">
+                    <span class="section-tag">Osobný tip</span>
+                    <h2 class="section-title">Aká je vaša <em>nálada</em>?</h2>
+                    <p class="section-desc">Vyberte si náladu a my vám odporučíme to najlepšie jedlo z nášho menu</p>
+                </div>
+                <div class="mood-grid" id="moodGrid">
+                    <div class="mood-card" data-mood="cozy" style="--mood-color: rgba(245, 158, 11, 0.1);">
+                        <span class="mood-emoji"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="1.5"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></span>
+                        <span class="mood-label">Pohoda</span>
+                    </div>
+                    <div class="mood-card" data-mood="adventurous" style="--mood-color: rgba(239, 68, 68, 0.1);">
+                        <span class="mood-emoji"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="1.5"><path d="M12 22c-4.97 0-9-2.24-9-5v-.09c0-2.07 1.37-4.15 4-5.41.58-.28.97-.87.97-1.5V6a5 5 0 0 1 8 0v4c0 .63.39 1.22.97 1.5C19.63 12.76 21 14.84 21 16.91V17c0 2.76-4.03 5-9 5z"/><path d="M12 22v-4"/></svg></span>
+                        <span class="mood-label">Dobrodružstvo</span>
+                    </div>
+                    <div class="mood-card" data-mood="healthy" style="--mood-color: rgba(34, 197, 94, 0.1);">
+                        <span class="mood-emoji"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.5"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><path d="M12 13V7"/><path d="M9 10l3-3 3 3"/></svg></span>
+                        <span class="mood-label">Zdravo</span>
+                    </div>
+                    <div class="mood-card" data-mood="fancy" style="--mood-color: rgba(168, 85, 247, 0.1);">
+                        <span class="mood-emoji"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+                        <span class="mood-label">Luxus</span>
+                    </div>
+                    <div class="mood-card" data-mood="hungry" style="--mood-color: rgba(251, 146, 60, 0.1);">
+                        <span class="mood-emoji"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fb923c" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></svg></span>
+                        <span class="mood-label">Veľký hlad</span>
+                    </div>
+                    <div class="mood-card" data-mood="quick" style="--mood-color: rgba(59, 130, 246, 0.1);">
+                        <span class="mood-emoji"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+                        <span class="mood-label">Rýchlo</span>
+                    </div>
+                    <div class="mood-card" data-mood="spicy" style="--mood-color: rgba(220, 38, 38, 0.1);">
+                        <span class="mood-emoji"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#dc2626" stroke-width="1.5"><path d="M12 2C8 6 4 10 4 14a8 8 0 0 0 16 0c0-4-4-8-8-12z"/><path d="M12 22v-4"/></svg></span>
+                        <span class="mood-label">Pikantné</span>
+                    </div>
+                    <div class="mood-card" data-mood="sweet" style="--mood-color: rgba(236, 72, 153, 0.1);">
+                        <span class="mood-emoji"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#ec4899" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+                        <span class="mood-label">Niečo špeciálne</span>
+                    </div>
+                </div>
+                <div class="mood-result" id="moodResult">
+                    <div class="mood-recommendation">
+                        <div class="mood-rec-img">
+                            <img id="moodImg" src="" alt="">
+                        </div>
+                        <div class="mood-rec-info">
+                            <span class="mood-rec-tag" id="moodRecTag">Pre vašu náladu</span>
+                            <h3 id="moodRecName">-</h3>
+                            <p id="moodRecDesc">-</p>
+                            <div class="mood-rec-footer">
+                                <span class="mood-rec-price" id="moodRecPrice">-</span>
+                                <button class="mood-rec-btn" id="moodRecBtn">Pridať do košíka</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Donáška <em>až k vám domov</em></h2>
+                <p>Objednajte si cez Bolt Food a vychutnajte si naše jedlá v pohodlí domova</p>
+                <a href="https://food.bolt.eu/sk-sk/401-kosice/p/109492-ha-noi-restaurant/" target="_blank" class="btn btn-primary btn-lg">
+                    <span>Objednať na Bolt Food</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <span class="section-tag">Kontaktujte nás</span>
+                    <h2 class="section-title">Tešíme sa <em>na vás</em></h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <h4>Adresa</h4>
+                                <p>Hlavná 37, 040 01 Košice</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Telefón</h4>
+                                <a href="tel:+421902284763">+421 902 284 763</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div>
+                                <h4>Otváracie hodiny</h4>
+                                <div class="hours-grid">
+                                    <span>Po — Pi</span><span>09:00 — 21:00</span>
+                                    <span>Sobota</span><span>10:00 — 20:30</span>
+                                    <span>Nedeľa</span><span>09:30 — 21:00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map reveal-right">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2633.8!2d21.25873!3d48.72043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sHlavn%C3%A1+37%2C+040+01+Ko%C5%A1ice!5e0!3m2!1ssk!2ssk!4v1696000000000!5m2!1ssk!2ssk" 
+                        width="100%" height="100%" style="border:0; border-radius: 20px;" allowfullscreen="" loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="HA NOI Restaurant location"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-kanji">河内</span>
+                        <span class="logo-text">HA NOI</span>
+                    </div>
+                    <p>Autentická vietnamská kuchyňa a čerstvé sushi v srdci Košíc od roku 2018.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigácia</h4>
+                    <a href="#home">Domov</a>
+                    <a href="#about">O nás</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#contact">Kontakt</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Objednávky</h4>
+                    <a href="https://food.bolt.eu/sk-sk/401-kosice/p/109492-ha-noi-restaurant/" target="_blank">Bolt Food</a>
+                    <a href="tel:+421902284763">Telefonická objednávka</a>
+                    <a href="#menu">Pozrieť menu</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Kontakt</h4>
+                    <a href="tel:+421902284763">+421 902 284 763</a>
+                    <span>Hlavná 37, Košice</span>
+                    <span>040 01</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HA NOI Restaurant. Všetky práva vyhradené.</p>
+                <p class="footer-tagline">Vytvorené s ❤️ pre milovníkov ázijskej kuchyne</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>🛒 Váš košík</h3>
+            <button class="cart-close" id="cartClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty">
+                <span class="cart-empty-icon">🍜</span>
+                <p>Váš košík je prázdny</p>
+                <span>Pridajte si niečo chutné z nášho menu!</span>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none">
+            <div class="cart-total">
+                <span>Celkom:</span>
+                <span class="cart-total-price" id="cartTotal">0,00 €</span>
+            </div>
+            <a href="https://food.bolt.eu/sk-sk/401-kosice/p/109492-ha-noi-restaurant/" target="_blank" class="btn btn-primary btn-block">
+                Objednať na Bolt Food
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-overlay" id="lightboxOverlay"></div>
+        <button class="lightbox-close" id="lightboxClose">✕</button>
+        <div class="lightbox-content">
+            <img src="" alt="Gallery Image" class="lightbox-img" id="lightboxImg">
+            <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        </div>
+    </div>
+
+    <!-- Toast notification -->
+    <div class="toast" id="toast">
+        <span class="toast-icon">✓</span>
+        <span class="toast-text" id="toastText">Pridané do košíka!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
